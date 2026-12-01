@@ -1,0 +1,1 @@
+export function binarySearch<T>(items: T[], target: T, compare: (a: T, b: T) => number) { let low = 0; let high = items.length - 1; while (low <= high) { const middle = Math.floor((low + high) / 2); const result = compare(items[middle], target); if (result === 0) return middle; if (result < 0) low = middle + 1; else high = middle - 1 } return -1 }
